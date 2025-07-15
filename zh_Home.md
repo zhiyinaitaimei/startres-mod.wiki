@@ -4,5 +4,5 @@
 
 ### 导航
 [视角绑定](https://github.com/zhiyinaitaimei/startres-mod/wiki/视角绑定)   
-[化身(召唤物)](https://github.com/zhiyinaitaimei/startres-mod/wiki/化身(召唤物))
+[化身(召唤物)](https://github.com/zhiyinaitaimei/startres-mod/wiki/化身(召唤物))   
 [配置文件](https://github.com/zhiyinaitaimei/startres-mod/wiki/配置文件)
