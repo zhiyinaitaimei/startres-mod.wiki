@@ -9,5 +9,5 @@ Beginners should read the [KubeJS official documentation](https://kubejs.com) fi
 
 ### Navigation  
 - [View-Binding System](https://github.com/zhiyinaitaimei/startres-mod/wiki/en_View-Binding)  
-- [Incarnation (Summon) Combat System](https://github.com/zhiyinaitaimei/startres-mod/wiki/en_Incarnation)
+- [Incarnation (Summon) Combat System](https://github.com/zhiyinaitaimei/startres-mod/wiki/en_Incarnation-Combat)
 - [Configuration File](https://github.com/zhiyinaitaimei/startres-mod/wiki/en_configuration)
