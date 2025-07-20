@@ -160,6 +160,7 @@ let health = 20 * fu
 incarnation.setMaxHealth(base+health) //额外生命值
 incarnation.setHealth(base+health) //额外生命值
 incarnation.spawn()//生成化身
+IncarnationHelper.setupFollowIncarnation(incarnation)  //注入AI
 event.player.getCooldowns().addCooldown(event.item, 20 * 60)
 
 })
