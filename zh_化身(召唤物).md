@@ -35,6 +35,11 @@ EntityEvents.hurt(event => {
 ```
 
 ## 完整用法
+导入所需的包
+```
+const IncarnationHelper = Java.loadClass("com.example.startres.kubejs.IncarnationKubeJSHelper")
+```
+
  示例:手持金剑右键召唤僵尸猪灵作战30秒,如果背包中有金锭则僵尸猪人额外获得力量buff,并且每1点攻击伤害会使僵尸猪灵的攻击伤害增加2点
 ```
 ItemEvents.rightClicked('minecraft:golden_sword', event => {//物品右键事件:金剑
@@ -69,6 +74,7 @@ incarnation.modifyAttribute('minecraft:generic.attack_damage','kubejs_incarnatio
 if (hasHydraHeart) { //如果拥有金锭
 incarnation.potionEffects.add('minecraft:strength', 900, 1, false, false)} //获得力量buff
 incarnation.spawn()//生成化身实体
+IncarnationHelper.setupFollowIncarnation(incarnation)  //注入AI
 })
 ```
 
@@ -93,6 +99,7 @@ incarnation.potionEffects.add('startres:incarnation_life', 20 * 20, 0,false,fals
 incarnation.potionEffects.add('startres:immune_all_neg',-1,4,false,false)//免疫负面效果
 event.player.potionEffects.add('startres:incarnation_cd', 30*20, 0,false,false) //设置化身默认冷却
 incarnation.spawn()//生成化身
+IncarnationHelper.setupFollowIncarnation(incarnation)  //注入AI
 })
 
 EntityEvents.spawned('minecraft:vex',event=>{ //实体生成事件,生成恼鬼时执行
@@ -105,6 +112,7 @@ event.entity.setCustomName("化身:恼鬼") // 设置名字
 event.entity.addTag("incarnation_owner_" + uuid) //设置化身主人UUID
 event.entity.potionEffects.add('startres:immune_all_neg',-1,4,false,false)//免疫负面效果
 event.entity.potionEffects.add('startres:incarnation_life', 30 * 20, 0,false,false)//化身持续时间
+IncarnationHelper.setupFollowIncarnation(incarnation)  //注入AI
 }
 })//唤魔者召唤的恼鬼自动检测主人(玩家)
 ```
