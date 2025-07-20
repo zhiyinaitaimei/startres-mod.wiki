@@ -82,7 +82,7 @@ ItemEvents.rightClicked('minecraft:golden_sword', event => {
     // Finalize
     event.player.potionEffects.add('startres:incarnation_cd', 50*20, 0, false, false);
     incarnation.spawn();
-    IncarnationHelper.setupFollowIncarnation(incarnation);  // Inject AI
+    IncarnationHelper.setupIncarnation(incarnation);  // Inject AI
 });
 ```
 
@@ -101,7 +101,7 @@ ItemEvents.rightClicked('minecraft:totem_of_undying', event => {
     
     event.player.potionEffects.add('startres:incarnation_cd', 30*20, 0, false, false);
     incarnation.spawn();
-    IncarnationHelper.setupFollowIncarnation(incarnation);
+    IncarnationHelper.setupIncarnation(incarnation);
 });
 
 // Vex minion handler
@@ -116,7 +116,7 @@ EntityEvents.spawned('minecraft:vex', event => {
                 .addTag("incarnation_owner_" + ownerTag.substring('incarnation_owner_'.length))
                 .potionEffects.add('startres:immune_all_neg', -1, 4, false, false)
                 .add('startres:incarnation_life', 30*20, 0, false, false);
-            IncarnationHelper.setupFollowIncarnation(event.entity);
+            IncarnationHelper.setupIncarnation(event.entity);
         }
     }
 });
